@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: MAK-AI-AGENT
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/MAK-AI
+    username: kabala
+    password: mark2004
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+server:
+  port: 8080
+
+portal:
+  base-url: https://myportal.mak.ac.ug/api/v1
+
+app:
+  token-encryption-key: ${TOKEN_ENCRYPTION_KEY}
+
