@@ -3,9 +3,9 @@ spring:
     name: MAK-AI-AGENT
 
   datasource:
-    url: jdbc:postgresql://localhost:5432/MAK-AI
-    username: kabala
-    password: mark2004
+    url: ${DATABASE_URL}
+    username: ${DATABASE_USERNAME}
+    password: ${DATABASE_PASSWORD}
   jpa:
     hibernate:
       ddl-auto: update
